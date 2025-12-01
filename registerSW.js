@@ -1,0 +1,1 @@
+if('serviceWorker' in navigator) {window.addEventListener('load', () => {navigator.serviceWorker.register('/deutsch-web-by-seif/sw.js', { scope: '/deutsch-web-by-seif/' })})}
